@@ -73,6 +73,13 @@ to install or sign the exported IPA afterward.
 
 Licensed under MPL-2.0.
 
-## <a href="https://ko-fi.com/shplash"><img src="https://img.shields.io/badge/Support-ko--fi-FF5E5B?style=for-the-badge" alt="Support"></a>
+## Support
 
-If IPAID has been useful to you, you can support its development as well as future projects.
+<p align="left">
+  <a href="https://ko-fi.com/shplash">
+    <img src="https://img.shields.io/badge/ko--fi-Support-FF5E5B?style=for-the-badge" alt="Support on Ko-fi">
+  </a>
+</p>
+
+Support this projects development as well as future projects :)
+
